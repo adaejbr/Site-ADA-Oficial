@@ -1,7 +1,7 @@
-import adahero from "../../assets/images/ada.webp";
-import guibooright from "../../assets/images/guiboo_01.svg";
-import guibooleft from "../../assets/images/guiboo_02.svg";
-import herobg from "../../assets/images/herobg.webp"
+import adahero from "../assets/images/ada.webp";
+import guibooright from "../assets/images/guiboo_01.svg";
+import guibooleft from "../assets/images/guiboo_02.svg";
+import herobg from "../assets/images/herobg.webp"
 import { Fragment } from "react";
 
 function HeroSection(){
