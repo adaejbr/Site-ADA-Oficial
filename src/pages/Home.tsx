@@ -1,7 +1,10 @@
 import Header from '../components/Header.tsx';
-import HeroSection from "../components/home/HeroSection";
+import DescricaoAda from '../sections/AdaDescription.tsx';
+import HeroSection from "../sections/HeroSection.tsx";
 import MVVCard from "../components/home/MVVCard/MVVCard.tsx";
 import MVVCardMobile from "../components/home/MVVCard/mobile/MVVCardMobile.tsx";
+import InfoCardSection from '../sections/InfoCardSection.tsx';
+
 
 function Home(){
     return(
@@ -13,7 +16,9 @@ function Home(){
                 <MVVCardMobile />
                 <MVVCard />
             </div>
-                
+
+            <DescricaoAda/>
+            <InfoCardSection />
         </div>
     )
 }
