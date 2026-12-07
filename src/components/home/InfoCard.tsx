@@ -2,9 +2,9 @@ import card from "../../assets/images/infocard.svg"
 import Botao from "./Button";
 
 interface CardProps {
-    title: string;
-    text: string;
-    buttonText: string;
+    title?: string;
+    text?: string;
+    buttonText?: string;
     
 }
 

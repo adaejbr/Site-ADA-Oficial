@@ -40,6 +40,9 @@
     }
 }
 
+p{
+}
+
 .animate-progress {
     animation: progress 8s linear forwards;
 }
@@ -61,7 +64,28 @@
     element-slide-up 0.3s both;
 }
 
+.embla__viewport {
+  overflow: hidden;
+}
 
+.embla__container {
+  display: flex;
+  touch-action: pan-y pinch-zoom;
+}
+
+.embla__slide {
+  flex: 0 0 100%;
+  min-width: 0;
+}
+
+button:hover {
+    transform: scale(1.1); 
+}
+
+button {
+    transition: all 0.1s; 
+    cursor: pointer;
+}
 
 @keyframes float {
   0%, 100% {
