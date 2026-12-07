@@ -1,11 +1,11 @@
-import notebook from "../../assets/images/notebook.svg"
-import Botao from "./Botao";
+import notebook from "../assets/images/notebook.svg"
+import Botao from "../components/home/Button";
 
 function DescricaoAda(){
     return(
-        <section className="w-full h-220 flex items-center justify-center">
+        <section className="bg-[#F9F5F1] w-full h-220 flex items-center justify-center">
             <div className="w-5xl h-112 bg-primary rounded-xl flex items-center p-8 overflow-visible">
-                <div className="flex-[2] px-6 flex flex-col gap-8">
+                <div className="flex-2 px-6 flex flex-col gap-8">
                     <p className="text-2xl font-medium">
                         Unindo prática acadêmica e inovação no mercado, a ADA capacita talentos em tecnologia e gestão para impulsionar o desenvolvimento socioeconômico de Medianeira.
                     </p>
@@ -13,7 +13,7 @@ function DescricaoAda(){
                     
                 </div>
 
-                <div className="flex-[1] flex justify-center items-center float">
+                <div className="flex-1 flex justify-center items-center float">
                     <img
                         src={notebook}
                         alt="Notebook Ada"
