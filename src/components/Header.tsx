@@ -1,5 +1,5 @@
 import { useState } from "react";
-import logo from "../assets/images/logo.png";
+import LogoAda from "./LogoAda";
 
 function Header(){
   const[menuOpen, setMenuOpen] = useState(false)
@@ -8,10 +8,7 @@ function Header(){
       <header className="bg-secondary w-full sm:px-8 px-4 sm:py-6 py-3">
 
         <div className="mx-auto flex items-center justify-between"> 
-          <div className="flex items-center sm:gap-3 gap-2">
-            <img src={logo} alt="Logo da ADA" className="h-10 sm:h-22 w-auto object-contain"/>
-            <span className="text-xl sm:text-5xl font-zico text-primary">ADA</span>
-          </div>
+          <LogoAda variant={1}/>
 
           {/* Botão Hambúrguer Animado (apenas mobile) */}
         <button
